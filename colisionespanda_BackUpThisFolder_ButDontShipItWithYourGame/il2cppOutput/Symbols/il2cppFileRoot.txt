@@ -1,1 +1,1 @@
-C:\Users\Juanca\Desktop\Proyectos y Entregables\RV y RA\VuforiaPruebasClase\Library\Bee\artifacts\Android\il2cppOutput\cpp
+C:\Users\Juanca\Desktop\Separando Proyectos Vuforia\Ninja Panda\Library\Bee\artifacts\Android\il2cppOutput\cpp

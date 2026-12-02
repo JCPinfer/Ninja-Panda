@@ -1307,9 +1307,7 @@
           },
           {
             "name": "SphereCollider",
-            "scenes": [
-              "Assets/Scenes/NinjaPanda juego/Colisiones Panda Juego.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
